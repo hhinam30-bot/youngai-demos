@@ -194,7 +194,7 @@ button { cursor: pointer; }
 }
 .preview-card .chat-head { background: #ffffff; }
 .preview-card .chat-log { overflow: visible; padding: 14px 12px 12px; }
-.preview-card .tc-tag { font-size: .68rem; }
+.preview-card .tc-tag { font-size: .68rem; margin-left: auto; }
 @media (max-width: 900px) { .preview-card { transform: none; } }
 
 /* ---------- Sections ---------- */
