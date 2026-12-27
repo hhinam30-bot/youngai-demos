@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0d1e47">
+<title>Paste Your Own FAQ Tester — Northline Demo Wall</title>
+<meta name="description" content="Paste your own FAQ text and test a rules-only chat engine right in your browser. No signup, no server, nothing leaves the page.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d4ed8'/%3E%3Cpath d='M7 18 16 10l9 8v6H7z' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="page-try">
+<a class="sr-only" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../" aria-label="Northline Live Demo Wall — home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.5 12 5l9 7.5"/><path d="M6 11.5V19h12v-7.5"/><path d="M10.5 19v-4.5h3V19"/></svg></span>
+      <span class="brand-name">Northline</span>
+      <span class="brand-sub">Live Demo Wall</span>
+    </a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../#trades">Demos</a>
+      <a href="../try/" aria-current="page">FAQ tester</a>
+      <a href="../why/">How it works</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../">← Live Demo Wall</a>
+    <span aria-hidden="true">/</span>
+    <span>FAQ tester</span>
+  </nav>
+
+  <header class="try-hero">
+    <span class="pill pill-soft">Rules-only engine · runs in your browser</span>
+    <h1>Paste your own FAQ. <span class="hl">Ask it anything.</span></h1>
+    <p class="lede">This is the same matching engine as the Basic package: no server, no API key, no account. Drop your Q&amp;A text below and test it here. Nothing leaves this page.</p>
+  </header>
+
+  <div class="try-grid">
+    <section class="card-panel" aria-labelledby="faq-label">
+      <div class="panel-head">
+        <h2 id="faq-label">1 · Your FAQ</h2>
+        <span class="parse-count" id="faq-count" aria-live="polite">0 Q&amp;A parsed</span>
+      </div>
+      <div class="try-samples" role="group" aria-label="Sample FAQs">
+        <button type="button" class="chip" data-sample="plumbing">Plumbing sample</button>
+        <button type="button" class="chip" data-sample="landscaping">Landscaping sample</button>
+        <button type="button" class="chip" data-sample="clear">Clear</button>
+      </div>
+      <label class="sr-only" for="faq-text">FAQ text (Q: question / A: answer)</label>
+      <textarea id="faq-text" class="faq-text" spellcheck="false" placeholder="Q: Do you charge for estimates?&#10;A: No. Estimates are free..."></textarea>
+      <p class="hint">Format: <code>Q: question</code> then <code>A: answer</code> — or just a line ending with <code>?</code> followed by its answer. Your text never leaves your browser.</p>
+    </section>
+
+    <section class="card-panel" aria-labelledby="test-label">
+      <div class="panel-head">
+        <h2 id="test-label">2 · Test the chat</h2>
+        <span class="parse-count" id="engine-time" aria-live="polite"></span>
+      </div>
+      <div class="chat chat-standalone" role="region" aria-label="Rules-only test chat">
+        <div class="chat-head">
+          <span class="avatar lg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span>
+          <div class="chat-id">
+            <strong>Rules-only demo bot</strong>
+            <span class="chat-sub"><i class="dot"></i>answers from the FAQ on the left</span>
+          </div>
+        </div>
+        <div class="chat-log" id="try-log" role="log" aria-live="polite" aria-relevant="additions" tabindex="0" aria-label="Test chat messages"></div>
+        <div class="chat-chips" id="try-chips" role="group" aria-label="Suggestions from your FAQ"></div>
+        <form class="chat-form" id="try-form" novalidate>
+          <input id="try-input" class="chat-text" type="text" placeholder="Ask your FAQ something…" aria-label="Type a question" maxlength="200" autocomplete="off" enterkeyhint="send">
+          <button type="submit" class="chat-send">Send</button>
+        </form>
+        <div class="chat-note">Demo mode: nothing is sent. The bot replies only from the FAQ you paste — if it finds no match, it says “not covered”.</div>
+      </div>
+    </section>
+  </div>
+
+  <div class="try-info-grid">
+    <article class="info-card">
+      <h3>Rules-only (Basic)</h3>
+      <p>Replies only from your approved Q&amp;A. Words are matched through synonym groups and weighted by how rare they are, so it runs at zero API cost — forever, on free static hosting.</p>
+      <ul>
+        <li>No API key, no monthly bill</li>
+        <li>Cannot invent a price</li>
+        <li>Best for 15–20 clear questions</li>
+      </ul>
+    </article>
+    <article class="info-card">
+      <h3>AI mode (Standard &amp; Premium)</h3>
+      <p>Adds an AI model on your own OpenAI or Gemini key. It understands paraphrased questions and replies in your brand voice — then falls back to the rules and a call button when unsure.</p>
+      <ul>
+        <li>Handles questions the FAQ phrases differently</li>
+        <li>“Not covered” → call button or short form</li>
+        <li>Your key, your account — never stored by me</li>
+      </ul>
+    </article>
+    <article class="info-card">
+      <h3>How it decides</h3>
+      <p>Your question is cleaned, split into words, mapped through synonyms (“cost” → “price”) and scored against each Q&amp;A entry, with rarer words counting more. Below 40% confidence it refuses instead of guessing.</p>
+      <ul>
+        <li>Deterministic: same question, same answer</li>
+        <li>Every answer shows its match score</li>
+        <li>No network requests at any step</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="foot-brand" href="../">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.5 12 5l9 7.5"/><path d="M6 11.5V19h12v-7.5"/><path d="M10.5 19v-4.5h3V19"/></svg></span>
+        Northline Live Demo Wall
+      </a>
+      <p>Fictional sample businesses for demonstration only. No data is collected, stored, or sent.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../#trades">Demos</a>
+      <a href="../try/">FAQ tester</a>
+      <a href="../why/">How it works</a>
+    </nav>
+    <p class="foot-note">Demo mode: nothing is sent. Sample FAQ text is fiction. The parser, engine and chat all run entirely in your browser.</p>
+  </div>
+</footer>
+
+<script src="../assets/engine.js"></script>
+<script src="../assets/try.js"></script>
+</body>
+</html>

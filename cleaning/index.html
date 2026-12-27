@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0d1e47">
+<title>Northline Clean — Live Demo | Northline Demo Wall</title>
+<meta name="description" content="Live demo of a cleaning company website chat assistant: sample FAQ answers, a per-visit instant cleaning estimate with extras and a demo-only booking form. Fictional sample business.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d4ed8'/%3E%3Cpath d='M7 18 16 10l9 8v6H7z' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="t-cleaning">
+<a class="sr-only" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../" aria-label="Northline Live Demo Wall — home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.5 12 5l9 7.5"/><path d="M6 11.5V19h12v-7.5"/><path d="M10.5 19v-4.5h3V19"/></svg></span>
+      <span class="brand-name">Northline</span>
+      <span class="brand-sub">Live Demo Wall</span>
+    </a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../#trades">Demos</a>
+      <a href="../try/">FAQ tester</a>
+      <a href="../why/">How it works</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../">← Live Demo Wall</a>
+    <span aria-hidden="true">/</span>
+    <span>Cleaning demo</span>
+  </nav>
+
+  <header class="trade-hero">
+    <span class="trade-pill">Sample business · Cleaning · fictional</span>
+    <h1>House cleaning prices and answers — <span class="hl">without the phone tag</span>.</h1>
+    <p class="lede">A live demo of the chat assistant for a made-up local cleaning team. Tap a question or ask in your own words — then try the instant estimate for a per-visit range with add-ons.</p>
+  </header>
+
+  <div class="trade-cols">
+    <aside class="info-col" id="info-col" aria-label="Sample business details and sample FAQ"></aside>
+    <section class="chat-col" aria-label="Chat assistant demo">
+      <div id="chat-root"></div>
+      <noscript><p class="hint noscript-note">This demo needs JavaScript — the chat and the estimate calculator run entirely in your browser.</p></noscript>
+    </section>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="foot-brand" href="../">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.5 12 5l9 7.5"/><path d="M6 11.5V19h12v-7.5"/><path d="M10.5 19v-4.5h3V19"/></svg></span>
+        Northline Live Demo Wall
+      </a>
+      <p>Fictional sample businesses for demonstration only. No data is collected, stored, or sent.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../#trades">Demos</a>
+      <a href="../try/">FAQ tester</a>
+      <a href="../why/">How it works</a>
+    </nav>
+    <p class="foot-note">Demo mode: nothing is sent. Phone numbers use the 555-01xx range reserved for fiction. Sample price tables are illustrations, not offers — the chat runs entirely in your browser.</p>
+  </div>
+</footer>
+
+<script src="../assets/engine.js"></script>
+<script src="../assets/trades.js"></script>
+<script src="../assets/widget.js"></script>
+<script>NorthlineDemo.mount("cleaning");</script>
+</body>
+</html>
